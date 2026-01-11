@@ -1,0 +1,7 @@
+{
+  "name": "EASY AGENDA - White-Label Scheduling",
+  "description": "Uma plataforma de agendamento white-label sofisticada para profissionais brasileiros com clientes internacionais. Painel administrativo em Português e interface de reserva em Inglês.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
